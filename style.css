@@ -1,0 +1,67 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+[contenteditable="true"] {
+    outline: 2px solid transparent;
+    transition: outline 0.2s ease-in-out;
+}
+
+[contenteditable="true"]:focus {
+    outline: 2px solid #a0aec0;
+    background-color: #fff;
+}
+
+/* Note card hover effect */
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Animations for notes */
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.note-appear {
+    animation: appear 0.3s ease-in-out;
+}
+
+@keyframes disappear {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+}
+
+.note-disappear {
+    animation: disappear 0.3s ease-in-out forwards;
+}
+
+/* Icon button styling */
+.btn-ghost i {
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+/* Better spacing for card actions */
+.card-actions {
+    gap: 0.5rem;
+}

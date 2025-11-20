@@ -1,0 +1,1 @@
+always perfer daisy ui
